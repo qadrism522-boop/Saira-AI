@@ -11,8 +11,8 @@ android {
         applicationId = "com.qadri.saira"
         minSdk = 24
         targetSdk = 34
-        versionCode = 1
-        versionName = "3.5.1"
+        versionCode = 2
+        versionName = "3.6.0"
     }
 
     buildFeatures {
@@ -40,4 +40,5 @@ dependencies {
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-extended")
     implementation("com.google.ai.client.generativeai:generativeai:0.9.0")
+    implementation("com.google.code.gson:gson:2.10.1")
 }
